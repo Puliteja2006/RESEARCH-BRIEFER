@@ -2,7 +2,7 @@
 
 **Get a sourced, fact-checked briefing on any topic in about a minute.** Every claim carries a numbered citation that links to a real web page, and a second pass re-checks the key claims.
 
-> **Live demo:** _add your Streamlit link here_
+> **Live demo:** https://research-briefer.streamlit.app/
 > **Screenshot:** _add a screenshot of a finished briefing here (`docs/screenshot.png`)_
 
 Runs on free keys: **Groq** (writes the answers) + **Tavily** (searches the web). Google Gemini and Claude also work.
