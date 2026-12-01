@@ -1,0 +1,6 @@
+requests
+google-genai
+anthropic
+streamlit
+python-docx
+pypdf

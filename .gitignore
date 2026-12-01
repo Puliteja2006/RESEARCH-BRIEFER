@@ -1,0 +1,6 @@
+.venv/
+briefer.db
+eval_runs/
+__pycache__/
+.env
+run.ps1
