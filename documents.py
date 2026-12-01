@@ -5,7 +5,7 @@ import os
 import re
 
 MAX_FILE_BYTES = 5_000_000
-MAX_CHARS = 40_000      # how much text is sent to the model
+MAX_CHARS = 40_000      
 MAX_PDF_PAGES = 80
 SUPPORTED = ("pdf", "docx", "txt", "md", "csv")
 
